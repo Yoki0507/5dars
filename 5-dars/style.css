@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+  
+    background-color: #2c2e48;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kottadiv{
+    background-color: #2c2e48;
+    border-radius: 40px;
+    padding: 20px;
+    
+    width: 1000px;
+    text-align: center;
+}
+
+.normaldiv{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.kokakola{
+    padding: 10px 20px;
+    border: ;
+    border-radius: 20px;
+}
+
+.rasmlar{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+
+.flexblox{
+    background-color: black;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 30px;
+    padding: 10px 20px;
+    margin: 20px auto;
+    display: inline-block;
+}
+
+.hack{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.blox{
+    background-color: red;
+    padding: 20px;
+    border-radius: 40px;
+    width: 40%;
+    margin: 10px;
+}
+
+.blox p {
+    background-color: lime;
+    color: black;
+    padding: 10px;
+    font-weight: bold;
+}
